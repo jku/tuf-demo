@@ -2,7 +2,7 @@
  "signatures": [
   {
    "keyid": "aa61e09f6af7662ac686cf0c6364079f63d3e7a86836684eeced93eace3acd81",
-   "sig": "30450221009a783eb9dd0273759e4c0fd9ddfa7f9f187f8262e866e5dd5d249df6fb434b2c022001f74d01a46c3c0e1d88333cf19b46d658dfdc98d4761e289f458848133d1097"
+   "sig": ""
   },
   {
    "keyid": "08af0ce41206baf8cf6b31623780d600f960a49367a9725e2eca4dd041f74a41",
@@ -10,13 +10,13 @@
   },
   {
    "keyid": "a3a544309a5d92b3a72b61aaa80c0b24883795cd998dd61be4d50837ab875f10",
-   "sig": "306402307b4098e8bec8429f3e3eef3005dd23315328c09f7c6dc546f67be30ca8da5f245bba4c7489546eb6d82c1887d0ba8c6b0230088a42da8b3c9bf987c850bde81897efb0b2809cb5b0e36bc1840a2c4491a3f7626abeb2c8ca62ffb936a196d7d51db0"
+   "sig": ""
   }
  ],
  "signed": {
   "_type": "root",
   "consistent_snapshot": true,
-  "expires": "2027-12-06T14:33:16Z",
+  "expires": "2027-12-06T15:12:27Z",
   "keys": {
    "08af0ce41206baf8cf6b31623780d600f960a49367a9725e2eca4dd041f74a41": {
     "keytype": "ecdsa",
@@ -42,14 +42,6 @@
     },
     "scheme": "ecdsa-sha2-nistp384",
     "x-tuf-on-ci-keyowner": "@jku"
-   },
-   "aa61e09f6af7662ac686cf0c6364079f63d3e7a86836684eeced93eace3acd81": {
-    "keytype": "ecdsa",
-    "keyval": {
-     "public": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEohqIdE+yTl4OxpX8ZxNUPrg3SL9H\nBDnhZuceKkxy2oMhUOxhWweZeG3bfM1T4ZLnJimC6CAYVU5+F5jZCoftRw==\n-----END PUBLIC KEY-----\n"
-    },
-    "scheme": "ecdsa-sha2-nistp256",
-    "x-tuf-on-ci-keyowner": "@jku"
    }
   },
   "roles": {
@@ -70,8 +62,8 @@
    },
    "targets": {
     "keyids": [
-     "aa61e09f6af7662ac686cf0c6364079f63d3e7a86836684eeced93eace3acd81",
-     "08af0ce41206baf8cf6b31623780d600f960a49367a9725e2eca4dd041f74a41"
+     "08af0ce41206baf8cf6b31623780d600f960a49367a9725e2eca4dd041f74a41",
+     "a3a544309a5d92b3a72b61aaa80c0b24883795cd998dd61be4d50837ab875f10"
     ],
     "threshold": 1
    },
