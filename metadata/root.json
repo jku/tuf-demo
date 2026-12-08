@@ -2,17 +2,21 @@
  "signatures": [
   {
    "keyid": "aa61e09f6af7662ac686cf0c6364079f63d3e7a86836684eeced93eace3acd81",
-   "sig": "304402207df19b19ab78fffd2dc872dc13e56214f611e3f5f3dfdb9669f008abe03a926602207fdc057032c3e0e6edc909e1b4e277bd3cb761d948fd14d6c3e14d62154757e2"
+   "sig": ""
   },
   {
    "keyid": "08af0ce41206baf8cf6b31623780d600f960a49367a9725e2eca4dd041f74a41",
+   "sig": ""
+  },
+  {
+   "keyid": "a3a544309a5d92b3a72b61aaa80c0b24883795cd998dd61be4d50837ab875f10",
    "sig": ""
   }
  ],
  "signed": {
   "_type": "root",
   "consistent_snapshot": true,
-  "expires": "2027-10-05T00:50:53Z",
+  "expires": "2027-12-07T07:29:41Z",
   "keys": {
    "08af0ce41206baf8cf6b31623780d600f960a49367a9725e2eca4dd041f74a41": {
     "keytype": "ecdsa",
@@ -31,6 +35,14 @@
     "x-tuf-on-ci-online-uri": "gcpkms:projects/python-tuf-kms/locations/global/keyRings/tuf-demo/cryptoKeys/snapshot/cryptoKeyVersions/1",
     "x-unknown-field-for-test": ""
    },
+   "a3a544309a5d92b3a72b61aaa80c0b24883795cd998dd61be4d50837ab875f10": {
+    "keytype": "ecdsa",
+    "keyval": {
+     "public": "-----BEGIN PUBLIC KEY-----\nMHYwEAYHKoZIzj0CAQYFK4EEACIDYgAE0lGSfi+bmr7rX22EESYAKaO8IlSrwcnc\nSPIRvdUl91MiC1roqLb2qumstYxMeOob3mUczwAzzLvnpqtSCiZiT8ATBBmVaZtQ\nftt0wMZtn9frCQCYpHZzo88dKNZaso0O\n-----END PUBLIC KEY-----\n"
+    },
+    "scheme": "ecdsa-sha2-nistp384",
+    "x-tuf-on-ci-keyowner": "@jku"
+   },
    "aa61e09f6af7662ac686cf0c6364079f63d3e7a86836684eeced93eace3acd81": {
     "keytype": "ecdsa",
     "keyval": {
@@ -43,8 +55,7 @@
   "roles": {
    "root": {
     "keyids": [
-     "aa61e09f6af7662ac686cf0c6364079f63d3e7a86836684eeced93eace3acd81",
-     "08af0ce41206baf8cf6b31623780d600f960a49367a9725e2eca4dd041f74a41"
+     "a3a544309a5d92b3a72b61aaa80c0b24883795cd998dd61be4d50837ab875f10"
     ],
     "threshold": 1
    },
@@ -73,7 +84,7 @@
    }
   },
   "spec_version": "1.0.31",
-  "version": 6,
+  "version": 7,
   "x-tuf-on-ci-expiry-period": 364,
   "x-tuf-on-ci-signing-period": 60
  }
