@@ -1,10 +1,12 @@
 {
   "invites": {
     "@jku": [
-      "root"
+      "root",
+      "targets"
     ],
     "@rdimitrov": [
-      "root"
+      "root",
+      "targets"
     ]
   }
 }
