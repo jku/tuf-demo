@@ -6,17 +6,21 @@
   },
   {
    "keyid": "08af0ce41206baf8cf6b31623780d600f960a49367a9725e2eca4dd041f74a41",
-   "sig": ""
+   "sig": "3045022100a71a7426f35620873aaa897d9aeec1c0003a03b2422ed14ad7eafa87ad28942b02203b38c45105bea2c990be6e04c499d0fe64522764ee580fd264cd4db335536572"
   },
   {
    "keyid": "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a",
    "sig": ""
+  },
+  {
+   "keyid": "5ce3a148a310b3838dc2f4bc757e7850d94a894a5dda8a8be7072e9673dac3a2",
+   "sig": "3065023002baadd4d65c67f7bc2656a7fdea95fff4b8459324ee8f0e4f7cf807698e9f55e856fc9c5d3204b716610a25928e824d023100f24604a246b214336a6b48ee3f7ea82ec1a8416c451fd820e4d882e54e4701de6638223798537405f345a89bb2ee4fb0"
   }
  ],
  "signed": {
   "_type": "root",
   "consistent_snapshot": true,
-  "expires": "2027-12-08T08:02:35Z",
+  "expires": "2027-12-08T11:43:03Z",
   "keys": {
    "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a": {
     "keytype": "ecdsa",
@@ -25,6 +29,14 @@
     },
     "scheme": "ecdsa-sha2-nistp384",
     "x-tuf-on-ci-keyowner": "@jku"
+   },
+   "5ce3a148a310b3838dc2f4bc757e7850d94a894a5dda8a8be7072e9673dac3a2": {
+    "keytype": "ecdsa",
+    "keyval": {
+     "public": "-----BEGIN PUBLIC KEY-----\nMHYwEAYHKoZIzj0CAQYFK4EEACIDYgAE489p4wEPp2WnctnWoPQJTvcmzfmgASjm\nq64JFzHfsn3rWzn+Hj/65CKgOBkkQ0rKLew8avMm9I3ynuv8gCiWtS7kSH+oyotp\nP91KwHJxQUjnLVS1i5JZmnrMAFezhr2e\n-----END PUBLIC KEY-----\n"
+    },
+    "scheme": "ecdsa-sha2-nistp384",
+    "x-tuf-on-ci-keyowner": "@rdimitrov"
    },
    "898df93c77c3dd2844bb60eecf3781392d8779df5407957870b6a9954b41b373": {
     "keytype": "ecdsa",
@@ -39,7 +51,8 @@
   "roles": {
    "root": {
     "keyids": [
-     "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a"
+     "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a",
+     "5ce3a148a310b3838dc2f4bc757e7850d94a894a5dda8a8be7072e9673dac3a2"
     ],
     "threshold": 1
    },
@@ -53,7 +66,8 @@
    },
    "targets": {
     "keyids": [
-     "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a"
+     "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a",
+     "5ce3a148a310b3838dc2f4bc757e7850d94a894a5dda8a8be7072e9673dac3a2"
     ],
     "threshold": 1
    },
