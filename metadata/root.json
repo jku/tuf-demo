@@ -2,24 +2,40 @@
  "signatures": [
   {
    "keyid": "aa61e09f6af7662ac686cf0c6364079f63d3e7a86836684eeced93eace3acd81",
-   "sig": "304402207df19b19ab78fffd2dc872dc13e56214f611e3f5f3dfdb9669f008abe03a926602207fdc057032c3e0e6edc909e1b4e277bd3cb761d948fd14d6c3e14d62154757e2"
+   "sig": "3045022100ad08aef6718f6dd504c289f02a1fb3c1a126a9807f114c98628b82df45bb8f37022021115027d2ffaac3c99eee51579c0a2c0d491a990985950ecf5b123693c8bd33"
   },
   {
    "keyid": "08af0ce41206baf8cf6b31623780d600f960a49367a9725e2eca4dd041f74a41",
-   "sig": ""
+   "sig": "3045022100a71a7426f35620873aaa897d9aeec1c0003a03b2422ed14ad7eafa87ad28942b02203b38c45105bea2c990be6e04c499d0fe64522764ee580fd264cd4db335536572"
+  },
+  {
+   "keyid": "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a",
+   "sig": "30660231009c85e5abd2a5942e875e49b4701271acb5d92060734f4a3dd0d1713f1a8a9cd37a4a021d92b5db5b27fadaefdd398a5f02310090d7a80a2e73ba9f8415f5d99d29e32b134a6254858c796e6cc5b85e5c1a9497f834d6d3b5454f745d283133a5a39a13"
+  },
+  {
+   "keyid": "5ce3a148a310b3838dc2f4bc757e7850d94a894a5dda8a8be7072e9673dac3a2",
+   "sig": "3065023002baadd4d65c67f7bc2656a7fdea95fff4b8459324ee8f0e4f7cf807698e9f55e856fc9c5d3204b716610a25928e824d023100f24604a246b214336a6b48ee3f7ea82ec1a8416c451fd820e4d882e54e4701de6638223798537405f345a89bb2ee4fb0"
   }
  ],
  "signed": {
   "_type": "root",
   "consistent_snapshot": true,
-  "expires": "2027-10-05T00:50:53Z",
+  "expires": "2027-12-08T11:43:03Z",
   "keys": {
-   "08af0ce41206baf8cf6b31623780d600f960a49367a9725e2eca4dd041f74a41": {
+   "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a": {
     "keytype": "ecdsa",
     "keyval": {
-     "public": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEeiu8or2aUi7VFURrhwsBecHjIAgP\nn7THYn9t7ZnYbngEsljbm4yKAjh8gXjC3aC0bM1ZQABRybhMgkti6wAu5w==\n-----END PUBLIC KEY-----\n"
+     "public": "-----BEGIN PUBLIC KEY-----\nMHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEpCxiIpPpaLZmGkMp0p8pUb5wwCtHogzj\n6ZEstSZpyvr2sPoYJANM9Q+wN8yCySIR87c7Pzy80LcNhhO+lRy7dX5x2Qt8KFjl\nZ1DVrBDUoZXJ0Are0cMJSvmKr807NZtk\n-----END PUBLIC KEY-----\n"
     },
-    "scheme": "ecdsa-sha2-nistp256",
+    "scheme": "ecdsa-sha2-nistp384",
+    "x-tuf-on-ci-keyowner": "@jku"
+   },
+   "5ce3a148a310b3838dc2f4bc757e7850d94a894a5dda8a8be7072e9673dac3a2": {
+    "keytype": "ecdsa",
+    "keyval": {
+     "public": "-----BEGIN PUBLIC KEY-----\nMHYwEAYHKoZIzj0CAQYFK4EEACIDYgAE489p4wEPp2WnctnWoPQJTvcmzfmgASjm\nq64JFzHfsn3rWzn+Hj/65CKgOBkkQ0rKLew8avMm9I3ynuv8gCiWtS7kSH+oyotp\nP91KwHJxQUjnLVS1i5JZmnrMAFezhr2e\n-----END PUBLIC KEY-----\n"
+    },
+    "scheme": "ecdsa-sha2-nistp384",
     "x-tuf-on-ci-keyowner": "@rdimitrov"
    },
    "898df93c77c3dd2844bb60eecf3781392d8779df5407957870b6a9954b41b373": {
@@ -30,21 +46,13 @@
     "scheme": "ecdsa-sha2-nistp256",
     "x-tuf-on-ci-online-uri": "gcpkms:projects/python-tuf-kms/locations/global/keyRings/tuf-demo/cryptoKeys/snapshot/cryptoKeyVersions/1",
     "x-unknown-field-for-test": ""
-   },
-   "aa61e09f6af7662ac686cf0c6364079f63d3e7a86836684eeced93eace3acd81": {
-    "keytype": "ecdsa",
-    "keyval": {
-     "public": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEohqIdE+yTl4OxpX8ZxNUPrg3SL9H\nBDnhZuceKkxy2oMhUOxhWweZeG3bfM1T4ZLnJimC6CAYVU5+F5jZCoftRw==\n-----END PUBLIC KEY-----\n"
-    },
-    "scheme": "ecdsa-sha2-nistp256",
-    "x-tuf-on-ci-keyowner": "@jku"
    }
   },
   "roles": {
    "root": {
     "keyids": [
-     "aa61e09f6af7662ac686cf0c6364079f63d3e7a86836684eeced93eace3acd81",
-     "08af0ce41206baf8cf6b31623780d600f960a49367a9725e2eca4dd041f74a41"
+     "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a",
+     "5ce3a148a310b3838dc2f4bc757e7850d94a894a5dda8a8be7072e9673dac3a2"
     ],
     "threshold": 1
    },
@@ -58,8 +66,8 @@
    },
    "targets": {
     "keyids": [
-     "aa61e09f6af7662ac686cf0c6364079f63d3e7a86836684eeced93eace3acd81",
-     "08af0ce41206baf8cf6b31623780d600f960a49367a9725e2eca4dd041f74a41"
+     "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a",
+     "5ce3a148a310b3838dc2f4bc757e7850d94a894a5dda8a8be7072e9673dac3a2"
     ],
     "threshold": 1
    },
@@ -73,7 +81,7 @@
    }
   },
   "spec_version": "1.0.31",
-  "version": 6,
+  "version": 7,
   "x-tuf-on-ci-expiry-period": 364,
   "x-tuf-on-ci-signing-period": 60
  }

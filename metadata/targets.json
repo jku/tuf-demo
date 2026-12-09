@@ -1,12 +1,12 @@
 {
  "signatures": [
   {
-   "keyid": "aa61e09f6af7662ac686cf0c6364079f63d3e7a86836684eeced93eace3acd81",
-   "sig": "3044022062cc89fae4c4394245febdcc5a423c3ebe6c2df822985ed4f7f8e0d2304942eb0220186c9f9dbb90603875e76a9c97a5122a6237ca91e4223bbc3d60559afa1bdba2"
+   "keyid": "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a",
+   "sig": "3065023014909c39981f1577caf813d0970fb8cf31fcbc09c3d7728a239191479a9f9a653fccffb7a118562bbd073866788cf42b023100b7865587c30cbd05af375ee0916faa3aa7791c496ac86eb61ac061c1a74bd76f43bda37af27d95978afece9a425c7251"
   },
   {
-   "keyid": "08af0ce41206baf8cf6b31623780d600f960a49367a9725e2eca4dd041f74a41",
-   "sig": ""
+   "keyid": "5ce3a148a310b3838dc2f4bc757e7850d94a894a5dda8a8be7072e9673dac3a2",
+   "sig": "30640230042555c865580467cc4411bcfc5515f5b483f2edc4ae3e4d2a0a3aaf1ecc637a44adc7ba04929ade1ee9200c238b34cd023026aac6379ce5d8369657de856c5eb52c817af952391f118ea4df88f5c15b0c46e3ddeeb7ac6d704e75ca4d82eba56830"
   }
  ],
  "signed": {
@@ -75,7 +75,7 @@
     }
    ]
   },
-  "expires": "2027-11-21T20:08:09Z",
+  "expires": "2027-12-08T07:42:05Z",
   "spec_version": "1.0.31",
   "targets": {
    "file1.txt": {
@@ -85,7 +85,7 @@
     "length": 5
    }
   },
-  "version": 8,
+  "version": 9,
   "x-tuf-on-ci-expiry-period": 365,
   "x-tuf-on-ci-signing-period": 60
  }
