@@ -7,13 +7,25 @@
   {
    "keyid": "08af0ce41206baf8cf6b31623780d600f960a49367a9725e2eca4dd041f74a41",
    "sig": ""
+  },
+  {
+   "keyid": "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a",
+   "sig": ""
   }
  ],
  "signed": {
   "_type": "root",
   "consistent_snapshot": true,
-  "expires": "2027-12-07T07:42:05Z",
+  "expires": "2027-12-08T08:02:35Z",
   "keys": {
+   "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a": {
+    "keytype": "ecdsa",
+    "keyval": {
+     "public": "-----BEGIN PUBLIC KEY-----\nMHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEpCxiIpPpaLZmGkMp0p8pUb5wwCtHogzj\n6ZEstSZpyvr2sPoYJANM9Q+wN8yCySIR87c7Pzy80LcNhhO+lRy7dX5x2Qt8KFjl\nZ1DVrBDUoZXJ0Are0cMJSvmKr807NZtk\n-----END PUBLIC KEY-----\n"
+    },
+    "scheme": "ecdsa-sha2-nistp384",
+    "x-tuf-on-ci-keyowner": "@jku"
+   },
    "898df93c77c3dd2844bb60eecf3781392d8779df5407957870b6a9954b41b373": {
     "keytype": "ecdsa",
     "keyval": {
@@ -26,7 +38,9 @@
   },
   "roles": {
    "root": {
-    "keyids": [],
+    "keyids": [
+     "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a"
+    ],
     "threshold": 1
    },
    "snapshot": {
@@ -38,7 +52,9 @@
     "x-tuf-on-ci-signing-period": 60
    },
    "targets": {
-    "keyids": [],
+    "keyids": [
+     "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a"
+    ],
     "threshold": 1
    },
    "timestamp": {

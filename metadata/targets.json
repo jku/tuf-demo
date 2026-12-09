@@ -1,5 +1,10 @@
 {
- "signatures": [],
+ "signatures": [
+  {
+   "keyid": "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a",
+   "sig": "3065023014909c39981f1577caf813d0970fb8cf31fcbc09c3d7728a239191479a9f9a653fccffb7a118562bbd073866788cf42b023100b7865587c30cbd05af375ee0916faa3aa7791c496ac86eb61ac061c1a74bd76f43bda37af27d95978afece9a425c7251"
+  }
+ ],
  "signed": {
   "_type": "targets",
   "delegations": {
